@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Love Gacha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+    <h1>💖 Love Gacha System 💖</h1>
+    <p id="hearts">หัวใจ: 0</p>
+
+    <button onclick="addHeart()">รับหัวใจ +1</button>
+    <br>
+    <button onclick="rollGacha()">สุ่มกาชา (ใช้ 5 หัวใจ)</button>
+
+    <h2 id="stickerResult"></h2>
+    <p id="message"></p>
+
+    <h3>สติ๊กเกอร์ที่ครอบครอง</h3>
+    <div id="inventory"></div>
+</div>
+
+<section id="sticker-collection" class="collection">
+    <h2>🎀 Sticker Collection 🎀</h2>
+    <div class="sticker-grid" id="collectionGrid"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

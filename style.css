@@ -1,0 +1,96 @@
+body {
+    background: linear-gradient(135deg, #ff9ebe, #ff4f70);
+    font-family: "Prompt", sans-serif;
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+
+.box {
+    background: rgba(255,255,255,0.25);
+    padding: 25px;
+    border-radius: 20px;
+    width: 350px;
+    margin: auto;
+    backdrop-filter: blur(8px);
+}
+
+button {
+    margin: 10px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 15px;
+    background: #ff5b8a;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    background: #ff396f;
+}
+
+#stickerResult {
+    font-size: 60px;
+    margin-top: 15px;
+}
+
+.sticker {
+    font-size: 40px;
+    padding: 6px;
+}
+
+.float-heart {
+    position: fixed;
+    font-size: 30px;
+    animation: floatUp 1.5s ease-out forwards;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0%   {opacity: 1; transform: translateY(0);}
+    100% {opacity: 0; transform: translateY(-100px);}
+}
+
+.collection {
+    margin: 30px auto;
+    max-width: 800px;
+    background: #ffe6ef;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(255, 120, 160, 0.2);
+    text-align: center;
+}
+
+.collection h2 {
+    color: #ff5e8e;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.sticker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 15px;
+    padding: 10px;
+}
+
+.sticker-item {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 3px 6px rgba(255, 150, 180, 0.3);
+    transition: 0.3s;
+}
+
+.sticker-item:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 12px rgba(255, 120, 160, 0.4);
+}
+
+.sticker-item img {
+    width: 70px;
+    height: 70px;
+}
